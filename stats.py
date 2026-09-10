@@ -11,3 +11,6 @@ def get_character_count(text: str) -> dict[str, int]:
         else:
             character_dict[lowered_char] = 1
     return character_dict
+
+def sort_on(vehicle: tuple[str, int]) -> int:
+    return vehicle[1]
