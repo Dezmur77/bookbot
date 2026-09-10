@@ -14,3 +14,13 @@ def get_character_count(text: str) -> dict[str, int]:
 
 def sort_on(vehicle: tuple[str, int]) -> int:
     return vehicle[1]
+
+def chars_dict_to_sorted_list(character_dict: dict[str, int]) -> list[tuple[str, int]]:
+    working_list = []
+    for key in character_dict:
+        working_tuple = (key, character_dict[key])
+        working_list.append(working_tuple)
+    
+    sorted_working_list = sorted(working_list, reverse=True, key=sort_on)
+
+    return sorted_working_list
